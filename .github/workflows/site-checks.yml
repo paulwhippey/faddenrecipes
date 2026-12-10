@@ -27,6 +27,9 @@ jobs:
             --verbose
             --no-progress
             --root-dir "${{ github.workspace }}"
-            --remap "assets/assets/ assets/"
+            --remap "faddenrecipes/faddenrecipes/ faddenrecipes/"
+            --remap "pages/faddenrecipes/ "
+            --exclude-path "assets"
             './**/*.html'
+
 
